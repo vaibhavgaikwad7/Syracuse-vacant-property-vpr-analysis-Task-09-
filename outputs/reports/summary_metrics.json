@@ -1,0 +1,22 @@
+{
+  "total_properties": 1435,
+  "residential": 1264,
+  "commercial": 171,
+  "vpr_unregistered": 1002,
+  "vpr_unregistered_pct": 69.8,
+  "vpr_valid": 201,
+  "vpr_expired": 232,
+  "has_vpr_total": 433,
+  "unique_zip_codes": 11,
+  "unique_neighborhoods": 33,
+  "zip_most_vacant": "13205",
+  "zip_most_vacant_count": 469,
+  "neighborhood_most_vacant": "Brighton",
+  "neighborhood_most_vacant_count": 207,
+  "chi_square_test": {
+    "chi2": 104.039,
+    "p_value": 0.001156,
+    "degrees_of_freedom": 64,
+    "significant_at_05": true
+  }
+}
